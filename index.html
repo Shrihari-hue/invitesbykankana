@@ -259,7 +259,7 @@ footer{background:var(--velvet);color:#E9D3A4;text-align:center;padding:28px 16p
 
   // one Maps button: Apple Maps on iPhone / iPad, Google Maps everywhere else
   const isApple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  if (isApple) document.getElementById('mapsBtn').href = 'https://maps.apple.com/?address=' + encodeURIComponent('No. 10/A, 10/B, No. 62, Lakshmipura Cross, Lakshmipura Post, Vidyaranyapura, Bengaluru, Karnataka 560097') + '&q=' + encodeURIComponent('Kankana');
+  if (isApple) document.getElementById('mapsBtn').href = 'https://maps.apple/p/64yVLexxQ0Uc81';
 
   // keep each painting's overlay locked to the painting, however the phone crops it
   const fitArt = () => document.querySelectorAll('.scene').forEach(s => {
