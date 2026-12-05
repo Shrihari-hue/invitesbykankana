@@ -210,7 +210,7 @@ footer{background:var(--velvet);color:#E9D3A4;text-align:center;padding:28px 16p
       <img class="foil" src="foil_venue.webp" alt="The Venue" style="width:66%;margin-bottom:-3%">
       <span class="rule" style="width:50%"></span>
       <p style="font-size:3.7cqw;line-height:1.5;margin-top:5%">No. 10/A, 10/B, No. 62, Lakshmipura Cross, Lakshmipura Post, Vidyaranyapura, Bengaluru, Karnataka 560097</p>
-      <a class="btn" style="margin-top:7%" href="https://www.google.com/maps/search/?api=1&amp;query=No.%2010%2FA%2C%2010%2FB%2C%20No.%2062%2C%20Lakshmipura%20Cross%2C%20Lakshmipura%20Post%2C%20Vidyaranyapura%2C%20Bengaluru%2C%20Karnataka%20560097" target="_blank" rel="noopener">
+      <a class="btn" id="mapsBtn" style="margin-top:7%" href="https://www.google.com/maps/search/?api=1&amp;query=No.%2010%2FA%2C%2010%2FB%2C%20No.%2062%2C%20Lakshmipura%20Cross%2C%20Lakshmipura%20Post%2C%20Vidyaranyapura%2C%20Bengaluru%2C%20Karnataka%20560097" target="_blank" rel="noopener">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>
         Open in Maps
       </a>
@@ -256,6 +256,10 @@ footer{background:var(--velvet);color:#E9D3A4;text-align:center;padding:28px 16p
   vid.addEventListener('ended', finish);
   vid.addEventListener('error', () => { if (opened) finish(); });
   seal.addEventListener('click', open);
+
+  // one Maps button: Apple Maps on iPhone / iPad, Google Maps everywhere else
+  const isApple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (isApple) document.getElementById('mapsBtn').href = 'https://maps.apple.com/?address=' + encodeURIComponent('No. 10/A, 10/B, No. 62, Lakshmipura Cross, Lakshmipura Post, Vidyaranyapura, Bengaluru, Karnataka 560097') + '&q=' + encodeURIComponent('Kankana');
 
   // keep each painting's overlay locked to the painting, however the phone crops it
   const fitArt = () => document.querySelectorAll('.scene').forEach(s => {
