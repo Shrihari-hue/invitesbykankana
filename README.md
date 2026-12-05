@@ -3,7 +3,7 @@
 Digital invitation for the grand launch of **Kankana · Weddings & Beyond**.
 
 - **Grand Opening**: Saturday, 12 December 2026, from 11:00 AM, followed by lunch
-- **Venue**: No. 10/A, 10/B, No. 62, Lakshmipura Cross, Lakshmipura Post, Vidyaranyapura, Bengaluru, Karnataka 560097
+- **Venue**: KANKANA, No. 10/A, 10/B, No. 62, Lakshmipura Cross, Post, Lakshmipura, Vidyaranyapura, Bengaluru, Karnataka 560097 ([Google Maps](https://maps.app.goo.gl/2E9bdvFNKd67Arqu5) · [Apple Maps](https://maps.apple/p/64yVLexxQ0Uc81))
 
 Guests tap the wax seal to open the envelope, then scroll through the invitation, countdown and venue.
 
