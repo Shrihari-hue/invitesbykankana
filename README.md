@@ -2,11 +2,10 @@
 
 Digital invitation for the grand launch of **Kankana · Weddings & Beyond**.
 
-- **Vastu Pooje**: Friday, 11 December 2026, 7:30 PM onwards
-- **Grand Opening**: Saturday, 12 December 2026
+- **Grand Opening**: Saturday, 12 December 2026, from 11:00 AM, followed by lunch
 - **Venue**: No. 10/A, 10/B, No. 62, Lakshmipura Cross, Lakshmipura Post, Vidyaranyapura, Bengaluru, Karnataka 560097
 
-Guests tap the wax seal to open the envelope, then scroll through the invitation, schedule, countdown and venue.
+Guests tap the wax seal to open the envelope, then scroll through the invitation, countdown and venue.
 
 ## Files
 
